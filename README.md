@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository is a public mirror of a private one with all previous commit history removed. This was because some commits contained sensitive information. If you would like to see the full commit history, please email one of our team members to request for access to the private repository.
+
 ## Building
 This project was compiled using the [Raspberry Pi Pico](https://marketplace.visualstudio.com/items?itemName=raspberry-pi.raspberry-pi-pico) extension for Visual Studio Code (hereinafter shortened to VSCode). See the [Manual Compilation](#manual-compilation) section if you want to compile this _without_ the extension. To clone this project:
 ```
