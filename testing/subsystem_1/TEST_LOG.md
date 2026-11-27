@@ -1,6 +1,6 @@
 # Subsystem 1 — test log
 
-**Subsystem:** Wi-Fi and telemetry  ·  **Student ID:** 2503522  ·  **Code:** `app_program/wifi_telemetry/`
+**Subsystem:** Wi-Fi and telemetry  ·  **Student ID:** 2503522  ·  **Code:** `app/wifi_telemetry/`
 
 See `testing/README.md` for how to run tests and record results.
 
